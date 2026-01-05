@@ -1,0 +1,37 @@
+// Valid code - should pass semantic analysis
+
+var x = 42
+var message = "hello world"
+var result = x + 10
+
+if (result > 50) {
+    print(message)
+} else {
+    print("too small")
+}
+
+var counter = 0
+while (counter < 3) {
+    counter = counter + 1
+    print(counter)
+}
+
+funk add(a, b) {
+    return a + b
+}
+
+funk greet(name) {
+    print("Hello, ", name)
+}
+
+var sum = add(10, 20)
+greet("World")
+
+for i from 0 to 5 {
+    print(i)
+}
+
+var numbers = [1, 2, 3]
+for item in numbers {
+    print(item)
+}

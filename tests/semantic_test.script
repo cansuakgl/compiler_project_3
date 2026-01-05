@@ -1,0 +1,66 @@
+// Semantic analyzer test file
+// Tests scope, undefined variables, function arity, etc.
+
+// Valid variable declarations
+var x = 10
+var name = "Alice"
+var flag = true
+var numbers = [1, 2, 3]
+
+// Error: redeclaration in same scope
+var x = 20
+
+// Valid function
+funk add(a, b) {
+    return a + b
+}
+
+// Error: redeclaring function
+funk add(x, y) {
+    return x + y
+}
+
+// Valid function call
+var result = add(5, 10)
+
+// Error: wrong number of arguments
+var bad1 = add(5)
+var bad2 = add(1, 2, 3)
+
+// Error: undefined function
+var bad3 = unknown_func(1, 2)
+
+// Error: calling a variable as function
+var bad4 = x(1, 2)
+
+// Error: using function as variable
+var bad5 = add + 1
+
+// Nested scopes
+if (flag) {
+    var inner = 100
+    print(inner)
+}
+// Error: inner is out of scope here
+print(inner)
+
+// Error: undefined variable
+print(undefined_var)
+
+// Error: return outside function
+return 42
+
+// For loop scope
+for i from 0 to 5 {
+    print(i)
+}
+// Error: i is out of scope
+print(i)
+
+// Valid nested function access
+funk outer() {
+    var local = 10
+    funk inner_call() {
+        return local
+    }
+}

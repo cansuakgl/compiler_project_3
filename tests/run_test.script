@@ -1,0 +1,25 @@
+// Simple execution test
+var x = 10
+var y = 20
+var sum = x + y
+print("Sum:", sum)
+
+if (sum > 25) {
+    print("Sum is large")
+} else {
+    print("Sum is small")
+}
+
+var i = 0
+while (i < 3) {
+    print("Loop:", i)
+    i = i + 1
+}
+
+var nums = [1, 2, 3]
+print("First:", nums[0])
+print("Second:", nums[1])
+
+for j from 0 to 3 {
+    print("For:", j)
+}
